@@ -1,0 +1,1 @@
+package ml; @net.minecraftforge.fml.common.Mod("modlang") public class Entry {public Entry(){}}
