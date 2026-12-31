@@ -1,1 +1,0 @@
-package ml.fab20; final class Tasks implements AutoCloseable {final java.util.concurrent.ScheduledThreadPoolExecutor pool; Tasks(int n){pool=new java.util.concurrent.ScheduledThreadPoolExecutor(n);}public void close(){pool.shutdownNow();}static void start(Runnable r){var t=new Thread(r,"ModLang");t.setDaemon(true);t.start();}}
